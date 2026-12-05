@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1990814524556128256",
+    "conversation_id": "2111592185426817137",
+    "created_at": "2026-10-18T08:25:08.000Z",
+    "display_text_range": [
+      9,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T09:25:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111735317187440889"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1379201115649142787",
+          "start": 0,
+          "username": "pr80nat"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111735317187440889",
+    "in_reply_to_user_id": "1379201115649142787",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111592185426817137",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pr80nat 最后悔碰感情"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1990814524556128256",
+        "conversation_id": "2111592185426817137",
+        "created_at": "2026-10-18T08:25:08.000Z",
+        "display_text_range": [
+          9,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T09:25:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111735317187440889"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1379201115649142787",
+              "start": 0,
+              "username": "pr80nat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111735317187440889",
+        "in_reply_to_user_id": "1379201115649142787",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111592185426817137",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pr80nat 最后悔碰感情"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1379201115649142787",
+        "conversation_id": "2111592185426817137",
+        "created_at": "2026-10-17T22:56:23.000Z",
+        "display_text_range": [
+          0,
+          147
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T23:56:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111592185426817137"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111592185426817137",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1344,
+          "like_count": 47,
+          "quote_count": 1,
+          "reply_count": 29,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "沐雨所属\n名人堂梦工厂及永夜安港\n现在这是我唯一能巡回以前互关好友的方式了…\n是的我是沐雨 药物百科那个沐雨\n永夜安港以前姓璐\n他走了后姓沐了 我会带着你的遗愿一直走下去的\n\n把永夜安港做大做大做大\n\n此贴为抽奖贴 \n抽新品 3t假鸭丸\n\n本次主题……\n就 你最后悔的事情是什么？\n随机抽三位哦"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-18T16:09:14.000Z",
+        "description": "08/顺直女/已戒o不割/❤️林檎🍎/回礼貌私信，我愛你們，快和我互fo吧",
+        "id": "1990814524556128256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111735317187440889",
+        "name": "Super Angle",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990814524556128256/1779562766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1993015280168308736/V-Etklsc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1873,
+          "following_count": 143,
+          "like_count": 424,
+          "listed_count": 2,
+          "media_count": 58,
+          "tweet_count": 499
+        },
+        "url": "",
+        "username": "angle71766",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-05T22:36:09.000Z",
+        "description": "永夜安港………你在永夜里永远安全的港湾\n继承璐的遗志 永夜及名人堂官方背书\n购买RC 或原粉联系tg：https://t.co/EEX7LugwWO",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/drug_artist",
+                "end": 74,
+                "expanded_url": "http://t.me/drug_artist",
+                "start": 51,
+                "url": "https://t.co/EEX7LugwWO"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pr80.net",
+                "end": 23,
+                "expanded_url": "http://pr80.net",
+                "start": 0,
+                "url": "https://t.co/cZkez63iNv"
+              }
+            ]
+          }
+        },
+        "id": "1379201115649142787",
+        "is_identity_verified": false,
+        "location": "Xanax 天国",
+        "most_recent_tweet_id": "2111712561175654524",
+        "name": "永夜安港pr80.net",
+        "pinned_tweet_id": "2111592185426817137",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1379201115649142787/1792255933",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111489417638776832/hAiB4OVQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 27,
+          "like_count": 80,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 16
+        },
+        "url": "https://t.co/cZkez63iNv",
+        "username": "pr80nat",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
